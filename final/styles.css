@@ -1,0 +1,76 @@
+* {
+  box-sizing:border-box
+}
+
+html, body {
+margin: 0;
+padding: 0;
+height: 300vh;
+background-color: darkcyan;
+}
+
+
+
+.carousel-item {
+  height: 650px; 
+  object-fit: fill;
+}
+
+
+.carousel-item img {
+  height: 100%;
+  object-fit: fill;
+}
+
+
+.container {
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: flex-start;
+  align-items: flex-start;
+  align-content: flex-start;
+  padding: 0px;
+  height: 100%;
+  width: 100%;
+  background-color: rgb(251, 250, 237);
+  column-gap: 5%;
+  row-gap: 20px;
+}
+
+.abtuscont p, .abtuscont > div > article > ul{
+  border: solid green 2px;
+} 
+
+
+.abtuscont table, td, th {
+  border: solid green 2px;
+}
+
+
+.boxborder {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btnbar {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: center;
+  align-items: center;
+  
+}
+
+.btnbar > div > .btn {
+  margin: 15px;
+  background-color: rgb(206, 206, 171);
+  color: green;
+}
+
+#abtusheader {
+  justify-self: center;
+}
+
+
